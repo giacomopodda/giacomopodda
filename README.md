@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Giacomo Podda
 
-<!--
-**giacomopodda/giacomopodda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web and gameplay developer from Italy. I build modular web projects and gameplay systems, with a focus on clean architecture, reusable code and practical problem solving.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **CORE!** - a modular framework for creating web apps and websites with HTML, CSS, JavaScript and Headless CMS.
+- **AnimeRumble** - a data-driven fighting game framework built in Godot 4, with frame data, input buffering and localized damage systems.
+- **Ric il Riccio** - a group project: a 2D platform game demo created to promote the children's book. I contribute as Game Designer and Tutorial Level Designer.
+
+## Tech
+
+`HTML5` · `CSS3` · `JavaScript` · `Git` · `GitHub` · `Netlify` · `Headless CMS` · `JSON` · `Godot 4` · `GDScript` · `Blender`
+
+## I have to learn
+
+I'm completing an IFTS course in application design and development. I am also interested in hardware, especially PC assembly, configuration and device maintenance.
+
+## Contact
+
+- Email: [giacomopodda9@gmail.com](mailto:giacomopodda9@gmail.com)
